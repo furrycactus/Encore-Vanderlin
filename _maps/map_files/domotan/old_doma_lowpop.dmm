@@ -204,18 +204,7 @@
 /turf/closed/wall/mineral/stone,
 /area/under/cavewet)
 "aaJ" = (
-/obj/machinery/light/fueled/wallfire/candle{
-	pixel_x = -32;
-	pixel_y = 0
-	},
-/obj/structure/chair/wood/alt/chair3{
-	dir = 1
-	},
-/obj/machinery/light/fueled/wallfire/candle{
-	pixel_x = -32;
-	pixel_y = 0
-	},
-/turf/open/floor/ruinedwood/chevron,
+/turf/open/floor/carpet/red,
 /area/indoors/town/church)
 "aaK" = (
 /obj/machinery/light/fueled/torchholder/hotspring{
@@ -589,8 +578,11 @@
 /turf/open/floor/cobble,
 /area/outdoors/town/plaza)
 "abQ" = (
-/obj/structure/fluff/railing/wood,
 /obj/machinery/light/fueled/torchholder/l,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall/retaining,
 /turf/open/openspace,
 /area/indoors/town/church/chapel)
 "abR" = (
@@ -1962,34 +1954,41 @@
 /turf/open/floor/grass/cold,
 /area/outdoors/town/plaza)
 "afI" = (
-/obj/structure/fluff/railing/border{
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 4
 	},
-/obj/structure/fluff/railing/wood,
-/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/fluff/railing/tall/retaining,
 /turf/open/openspace,
 /area/indoors/town/church/chapel)
 "afJ" = (
 /obj/structure/fluff/psycross/visires{
 	layer = 10
 	},
-/turf/open/floor/metal/alt,
+/turf/open/floor/metal/barograte,
 /area/indoors/town/church/chapel)
 "afK" = (
-/obj/structure/fluff/railing/border{
+/obj/machinery/light/fueled/torchholder/l,
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 8
 	},
-/obj/structure/fluff/railing/wood,
-/obj/machinery/light/fueled/torchholder/l,
+/obj/structure/fluff/railing/tall/retaining,
 /turf/open/openspace,
 /area/indoors/town/church/chapel)
 "afL" = (
-/obj/structure/fluff/railing/wood,
 /obj/machinery/light/fueled/torchholder/r,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall/retaining,
 /turf/open/openspace,
 /area/indoors/town/church/chapel)
 "afM" = (
 /obj/machinery/light/fueled/torchholder/l,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall/retaining/stone,
 /turf/open/openspace,
 /area/indoors/town/church/chapel)
 "afN" = (
@@ -2015,11 +2014,16 @@
 /obj/structure/fluff/psycross/gani{
 	layer = 10
 	},
-/turf/open/floor/metal,
+/turf/open/floor/metal/barograte,
 /area/indoors/town/church/chapel)
 "afR" = (
 /obj/structure/fluff/psycross/hugecrystal/unsafe{
 	layer = 10
+	},
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 2.7;
+	pixel_y = 14
 	},
 /turf/open/floor/metal/barograte,
 /area/indoors/town/church/chapel)
@@ -2031,10 +2035,16 @@
 /obj/structure/fluff/psycross/akan{
 	layer = 10
 	},
-/turf/open/floor/metal,
+/turf/open/floor/metal/barograte,
 /area/indoors/town/church/chapel)
 "afU" = (
 /obj/machinery/light/fueled/torchholder/r,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
 /turf/open/openspace,
 /area/indoors/town/church/chapel)
 "afV" = (
@@ -2049,10 +2059,13 @@
 /turf/open/floor/ruinedwood/chevron,
 /area/indoors/town/clinic_large)
 "afX" = (
-/obj/structure/fluff/railing/border{
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 4
 	},
-/obj/machinery/light/fueled/torchholder/r,
 /turf/open/openspace,
 /area/indoors/town/church/chapel)
 "afY" = (
@@ -2066,17 +2079,20 @@
 /obj/structure/fluff/psycross/mjallidhorn{
 	layer = 10
 	},
-/turf/open/floor/metal/alt,
+/turf/open/floor/metal/barograte,
 /area/indoors/town/church/chapel)
 "aga" = (
 /obj/structure/fluff/walldeco/gear,
 /turf/closed/wall/mineral/pipe,
 /area/outdoors/town/roofs)
 "agb" = (
-/obj/structure/fluff/railing/border{
+/obj/machinery/light/fueled/torchholder/l,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 8
 	},
-/obj/machinery/light/fueled/torchholder/l,
 /turf/open/openspace,
 /area/indoors/town/church/chapel)
 "agc" = (
@@ -2822,6 +2838,9 @@
 /area/outdoors/exposed)
 "ath" = (
 /obj/structure/window/stained/yellow,
+/obj/structure/curtain/greencurtainold/dir{
+	dir = 4
+	},
 /turf/open/floor/churchmarble,
 /area/indoors/town/church/chapel)
 "ats" = (
@@ -2843,10 +2862,10 @@
 /turf/open/floor/cobblerock,
 /area/outdoors/town/plaza)
 "atQ" = (
-/obj/structure/fluff/railing/border,
-/obj/structure/fluff/railing/border{
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 4
 	},
+/obj/structure/fluff/railing/tall/retaining/stone,
 /turf/open/openspace,
 /area/indoors/town/church/inquisition)
 "atW" = (
@@ -3071,26 +3090,11 @@
 /turf/open/floor/ruinedwood,
 /area/indoors/town/clinic_large)
 "aAj" = (
-/obj/item/clothing/neck/coif,
-/obj/item/storage/sack{
-	pixel_x = -6;
-	pixel_y = 8
+/obj/structure/carpet/navy,
+/obj/effect/landmark/start/monk{
+	dir = 4
 	},
-/obj/item/storage/sack{
-	pixel_x = -6;
-	pixel_y = -6
-	},
-/obj/item/storage/belt/pouch{
-	pixel_x = 9;
-	pixel_y = 7
-	},
-/obj/item/storage/belt/pouch{
-	pixel_x = 9;
-	pixel_y = -6
-	},
-/obj/structure/table/wood,
-/obj/machinery/light/fueled/wallfire/candle/r,
-/turf/open/floor/carpet/royalblack,
+/turf/open/floor/church/purple,
 /area/indoors/town/church)
 "aAB" = (
 /obj/structure/table/wood{
@@ -3362,11 +3366,11 @@
 /obj/structure/chair/wood/alt/chair3{
 	dir = 8
 	},
-/obj/structure/fluff/railing/border{
-	dir = 4
-	},
 /obj/effect/landmark/start/churchling{
 	dir = 8
+	},
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
 	},
 /turf/open/floor/ruinedwood,
 /area/indoors/town/church)
@@ -3760,6 +3764,13 @@
 	},
 /turf/open/floor/blocks/stonered,
 /area/under/town/sewer)
+"aTG" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall/retaining/stone,
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "aTQ" = (
 /obj/structure/fluff/railing/wood{
 	dir = 1;
@@ -3959,8 +3970,9 @@
 /turf/open/floor/churchmarble,
 /area/indoors/town/church/chapel)
 "aZX" = (
-/obj/machinery/light/fueled/torchholder/l,
-/turf/open/floor/church/purple,
+/obj/structure/window/stained/yellow,
+/obj/structure/curtain/bluecurtainold/dir,
+/turf/open/floor/churchmarble,
 /area/indoors/town/church)
 "bak" = (
 /obj/structure/chair/wood/alt/chair_noble/red,
@@ -5007,9 +5019,6 @@
 /area/outdoors/town/docksmortimer)
 "bEt" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/fluff/railing/border{
-	dir = 10
-	},
 /obj/structure/fluff/railing/wood{
 	dir = 8
 	},
@@ -5207,6 +5216,16 @@
 /obj/structure/fake_machine/scomm,
 /turf/open/floor/grass/cold,
 /area/outdoors/exposed)
+"bLg" = (
+/obj/machinery/light/fueled/torchholder/l,
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "bLD" = (
 /turf/open/floor/naturalstone,
 /area/indoors/town/noble_manor/yellow)
@@ -5730,6 +5749,13 @@
 	},
 /turf/open/floor/rooftop,
 /area/outdoors/town/roofs)
+"caZ" = (
+/obj/structure/chair/bench/church{
+	dir = 1
+	},
+/obj/structure/carpet/green,
+/turf/open/floor/church,
+/area/indoors/town/church/chapel)
 "cbp" = (
 /obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 1
@@ -6032,7 +6058,7 @@
 	},
 /obj/effect/mapping_helpers/access/keyset/church/general,
 /obj/effect/mapping_helpers/access/locker,
-/turf/open/floor/cobble,
+/turf/open/floor/concrete,
 /area/indoors/town/church)
 "cng" = (
 /turf/open/openspace,
@@ -6301,7 +6327,7 @@
 	name = "Storage"
 	},
 /obj/effect/mapping_helpers/access/locker,
-/turf/open/floor/blocks,
+/turf/open/floor/concrete,
 /area/indoors/town/church)
 "cwT" = (
 /obj/structure/toilet/filled,
@@ -6448,6 +6474,14 @@
 "cBx" = (
 /turf/open/floor/carpet/red,
 /area/indoors/town/keep)
+"cBA" = (
+/obj/structure/fluff/walldeco/vinez/blue,
+/obj/structure/window/stained/yellow,
+/obj/structure/curtain/purplecurtainold/dir{
+	dir = 8
+	},
+/turf/open/floor/church,
+/area/indoors/town/church/chapel)
 "cCg" = (
 /obj/structure/fluff/railing/wood{
 	dir = 4
@@ -7272,7 +7306,8 @@
 /obj/structure/door/stone{
 	name = "Templar Quarter"
 	},
-/turf/open/floor/churchrough/purple,
+/obj/effect/mapping_helpers/access/locker,
+/turf/open/floor/concrete,
 /area/indoors/town/church)
 "cYy" = (
 /obj/effect/decal/cleanable/dirt/cobweb{
@@ -7298,8 +7333,10 @@
 /turf/open/floor/blocks/stonered/tiny,
 /area/indoors/town/clinic_large)
 "dag" = (
-/obj/structure/window/stained/yellow,
-/turf/open/floor/ruinedwood/alt,
+/obj/machinery/light/fueled/wallfire{
+	pixel_y = 32
+	},
+/turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/church)
 "dah" = (
 /obj/effect/decal/cobbleedge{
@@ -7504,10 +7541,9 @@
 /turf/open/floor/churchrough/purple,
 /area/indoors/town/keep)
 "dgN" = (
-/obj/structure/bed,
-/obj/item/bedsheet/cloth,
-/obj/effect/landmark/start/churchling,
-/turf/open/floor/carpet/royalblack,
+/obj/structure/bookcase/random/thesis,
+/obj/machinery/light/fueled/wallfire/candle/r,
+/turf/open/floor/carpet/purple,
 /area/indoors/town/church)
 "dha" = (
 /obj/structure/fluff/railing/wood{
@@ -7778,6 +7814,13 @@
 	},
 /turf/open/floor/cobble,
 /area/outdoors/town/neighborhood/east)
+"drS" = (
+/obj/structure/window/stained/yellow,
+/obj/structure/curtain/purplecurtainold/dir{
+	dir = 8
+	},
+/turf/open/floor/churchmarble,
+/area/indoors/town/church/chapel)
 "drW" = (
 /obj/structure/mannequin/male,
 /obj/item/clothing/shoes/boots/armor,
@@ -8431,6 +8474,16 @@
 /obj/effect/landmark/events/haunts,
 /turf/open/floor/ruinedwood/two,
 /area/indoors/town/keep/magician)
+"dNy" = (
+/obj/machinery/light/fueled/torchholder/l,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "dNz" = (
 /obj/structure/door/green{
 	name = "Botanical Garden"
@@ -8660,12 +8713,19 @@
 	},
 /turf/open/floor/church/purple,
 /area/indoors/town/church)
+"dTX" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall/retaining/stone,
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "dUK" = (
 /obj/structure/closet/crate/chest/shippingcrate,
 /turf/open/floor/cobblerock,
 /area/under/town/basement)
 "dUS" = (
-/obj/structure/fluff/railing/border{
+/obj/structure/fluff/walldeco/church/line{
 	dir = 1
 	},
 /turf/open/floor/ruinedwood,
@@ -8827,7 +8887,7 @@
 /area/under/cavewet)
 "eah" = (
 /obj/structure/fluff/hanging_banners/church,
-/obj/structure/fluff/railing/border{
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 4
 	},
 /turf/open/openspace,
@@ -9231,13 +9291,13 @@
 /turf/open/floor/church,
 /area/indoors/town/keep/magician/basement)
 "epm" = (
-/obj/structure/closet/crate/crafted_closet,
-/obj/item/clothing/shirt/undershirt/priest,
-/obj/item/clothing/shirt/robe/priest,
-/obj/structure/fake_machine/mail{
-	mailtag = "Priest"
+/obj/structure/curtain/redcurtainold/dir{
+	dir = 1
 	},
-/turf/open/floor/ruinedwood/chevron,
+/obj/structure/window/openclose/reinforced{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/turned,
 /area/indoors/town/church)
 "epD" = (
 /obj/item/gem,
@@ -9586,6 +9646,13 @@
 	},
 /turf/open/floor/dirt,
 /area/indoors/soilsons)
+"ezj" = (
+/obj/structure/chair/bench/church/mid{
+	dir = 1
+	},
+/obj/structure/carpet/green,
+/turf/open/floor/church,
+/area/indoors/town/church/chapel)
 "ezx" = (
 /obj/effect/landmark/start/monk{
 	dir = 4
@@ -9619,22 +9686,17 @@
 /turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/keep/magician)
 "eAT" = (
-/obj/structure/closet/crate/chest{
-	lockid = "priest"
-	},
-/obj/item/storage/keyring,
-/obj/item/key/church,
-/obj/item/key/church,
-/obj/item/key/church,
-/obj/item/needle,
-/obj/machinery/light/fueled/wallfire/candle{
-	pixel_x = -32;
-	pixel_y = 0
-	},
-/obj/item/key/church,
-/obj/item/key/church,
-/obj/item/key/church,
-/turf/open/floor/ruinedwood/chevron,
+/obj/structure/closet/crate/chest/neu_iron,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/natural/feather,
+/turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/church)
 "eAX" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -9866,6 +9928,7 @@
 "eIt" = (
 /obj/structure/closet/crate/crafted_closet,
 /obj/item/clothing/cloak/raincloak,
+/obj/machinery/light/fueled/wallfire/candle/l,
 /turf/open/floor/churchrough,
 /area/indoors/town/church/chapel)
 "eIx" = (
@@ -10076,10 +10139,12 @@
 /turf/open/floor/ruinedwood/alt,
 /area/indoors/town/clinic_large)
 "eQd" = (
-/obj/structure/fermentation_keg/random/water,
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/church/purple,
-/area/indoors/town/church)
+/obj/structure/fluff/hanging_banners/church,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "eQk" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/machinery/light/fueled/torchholder/c,
@@ -10459,6 +10524,15 @@
 	},
 /turf/open/floor/metal/alt,
 /area/outdoors/town)
+"fcl" = (
+/obj/structure/window/openclose{
+	dir = 8
+	},
+/obj/structure/curtain/redcurtainold/dir{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/church)
 "fcq" = (
 /obj/structure/fluff/walldeco/vinez/blue,
 /turf/closed/wall/mineral/stone,
@@ -10648,6 +10722,9 @@
 /area/under/town/sewer)
 "fiN" = (
 /obj/structure/window/stained/yellow,
+/obj/structure/curtain/greencurtainold/dir{
+	dir = 1
+	},
 /turf/open/floor/churchrough,
 /area/indoors/town/church/chapel)
 "fiU" = (
@@ -11482,6 +11559,11 @@
 "fEc" = (
 /turf/open/openspace,
 /area)
+"fEw" = (
+/obj/structure/bookcase/random/apocrypha,
+/obj/machinery/light/fueled/wallfire/candle/l,
+/turf/open/floor/carpet/purple,
+/area/indoors/town/church)
 "fEJ" = (
 /obj/effect/decal/cobbleedge{
 	dir = 5
@@ -11545,7 +11627,7 @@
 /obj/structure/chair/bench/church/r{
 	dir = 1
 	},
-/obj/structure/carpet/red,
+/obj/structure/carpet/green,
 /turf/open/floor/church,
 /area/indoors/town/church/chapel)
 "fGy" = (
@@ -12040,6 +12122,9 @@
 /area/indoors/town/keep/garrison)
 "fXe" = (
 /obj/structure/window/stained/yellow,
+/obj/structure/curtain/redcurtainold/dir{
+	dir = 1
+	},
 /turf/open/floor/churchmarble,
 /area/indoors/town/church)
 "fXi" = (
@@ -12102,13 +12187,13 @@
 /obj/structure/chair/wood/alt/chair3{
 	dir = 8
 	},
-/obj/structure/fluff/railing/border{
-	dir = 4
-	},
 /obj/effect/landmark/start/churchling{
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
+	},
 /turf/open/floor/ruinedwood,
 /area/indoors/town/church)
 "fZn" = (
@@ -12152,7 +12237,7 @@
 /turf/open/floor/twig,
 /area/under/town/basement/smugglers_den)
 "gaO" = (
-/obj/structure/carpet/purple,
+/obj/structure/carpet/green,
 /turf/open/floor/ruinedwood,
 /area/indoors/town/church)
 "gaX" = (
@@ -12196,6 +12281,13 @@
 /mob/living/simple_animal/hostile/retaliate/saigabuck/tame,
 /turf/open/floor/dirt/road,
 /area/indoors/town/garrison)
+"gbZ" = (
+/obj/structure/chair/bench/church/r{
+	dir = 1
+	},
+/obj/structure/carpet/cyan,
+/turf/open/floor/church,
+/area/indoors/town/church/chapel)
 "gch" = (
 /obj/structure/fake_machine/lottery_roguetown,
 /obj/structure/chair/stool,
@@ -13233,13 +13325,7 @@
 /turf/open/floor/ruinedwood/turned/darker,
 /area/outdoors/beach)
 "gHR" = (
-/obj/machinery/light/fueled/wallfire/candle{
-	pixel_x = -32;
-	pixel_y = 0
-	},
-/obj/structure/bed/wool/double,
-/obj/item/bedsheet/fabric_double,
-/turf/open/floor/carpet/royalblack,
+/turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/church)
 "gHV" = (
 /obj/structure/fluff/railing/wood,
@@ -13563,6 +13649,12 @@
 	},
 /turf/open/floor/ruinedwood/turned/alt,
 /area/outdoors/town)
+"gTM" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 1
+	},
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "gTY" = (
 /obj/structure/fluff/hanging_banners,
 /turf/open/openspace,
@@ -14026,17 +14118,12 @@
 /turf/open/floor/cobble,
 /area/outdoors/town)
 "hfV" = (
-/obj/structure/fluff/walldeco/church/line{
-	dir = 1
-	},
-/obj/structure/fluff/walldeco/church/line{
-	dir = 8
-	},
-/obj/structure/fluff/walldeco/church/line{
+/obj/machinery/light/fueled/wallfire/candle/l,
+/obj/structure/chair/wood/alt/fancy{
 	dir = 4
 	},
-/turf/open/floor/churchmarble/violet,
-/area/indoors/town/church/inquisition)
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/church)
 "hgc" = (
 /obj/structure/bars,
 /turf/open/floor/cobble/alt,
@@ -14180,6 +14267,12 @@
 	},
 /turf/open/floor/blocks,
 /area/indoors/town/tavern/saiga)
+"hkk" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "hks" = (
 /obj/effect/decal/cobbleedge{
 	dir = 9
@@ -14749,7 +14842,10 @@
 /turf/open/floor/grass/cold,
 /area/outdoors/exposed)
 "hAH" = (
-/obj/structure/fluff/railing/border{
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 8
 	},
 /turf/open/openspace,
@@ -15342,6 +15438,22 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/cobble,
 /area/indoors/shelter)
+"hQI" = (
+/obj/structure/closet/keyrack{
+	pixel_y = 0;
+	pixel_x = -27
+	},
+/obj/item/key/church,
+/obj/item/key/church,
+/obj/item/key/church,
+/obj/item/key/graveyard,
+/obj/item/key/graveyard,
+/obj/item/key/graveyard,
+/obj/item/key/inquisition,
+/obj/item/key/inquisition,
+/obj/item/key/inquisition,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/church)
 "hQP" = (
 /turf/open/floor/snow/rough,
 /area/outdoors/town/neighborhood/east)
@@ -15976,7 +16088,7 @@
 	name = "Toilet"
 	},
 /obj/effect/mapping_helpers/access/keyset/church/general,
-/turf/open/floor/blocks/green,
+/turf/open/floor/concrete,
 /area/indoors/town/church)
 "inR" = (
 /obj/effect/landmark/events/testportal{
@@ -16048,6 +16160,13 @@
 	},
 /turf/open/floor/church/violet,
 /area/indoors/town/keep/garrison)
+"iqg" = (
+/obj/structure/chair/bench/church/r{
+	dir = 1
+	},
+/obj/structure/carpet,
+/turf/open/floor/church,
+/area/indoors/town/church/chapel)
 "iqr" = (
 /obj/structure/flora/driftwood,
 /turf/open/floor/sand,
@@ -16652,14 +16771,6 @@
 "iDV" = (
 /obj/structure/table/wood,
 /obj/item/reagent_containers/glass/cup/wooden{
-	pixel_x = 6;
-	pixel_y = -5
-	},
-/obj/item/reagent_containers/glass/cup/wooden{
-	pixel_x = -5;
-	pixel_y = -3
-	},
-/obj/item/reagent_containers/glass/cup/wooden{
 	pixel_x = -8;
 	pixel_y = 9
 	},
@@ -16669,6 +16780,14 @@
 	},
 /obj/structure/fluff/walldeco/church/line{
 	dir = 4
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_x = -5;
+	pixel_y = -3
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_x = 6;
+	pixel_y = -5
 	},
 /turf/open/floor/church,
 /area/indoors/town/church)
@@ -16709,6 +16828,26 @@
 	},
 /turf/open/floor/wood,
 /area/indoors/town/keep)
+"iFs" = (
+/obj/structure/fluff/sunrug{
+	pixel_y = -8;
+	pixel_x = -14
+	},
+/obj/structure/bed/wool/pillow/orange/regal{
+	pixel_y = 8;
+	pixel_x = -6
+	},
+/obj/item/pillow/orange/regal{
+	pixel_y = 26;
+	pixel_x = 8
+	},
+/obj/structure/fluff/clutter/teapot{
+	pixel_y = -20;
+	pixel_x = 10;
+	layer = 3
+	},
+/turf/open/floor/church/purple,
+/area/indoors/town/church)
 "iFz" = (
 /obj/machinery/essence/enchantment_altar{
 	pixel_x = -1;
@@ -17167,6 +17306,7 @@
 /obj/structure/fluff/railing/border{
 	dir = 4
 	},
+/obj/effect/landmark/observer_start,
 /turf/open/openspace,
 /area/indoors/town/church/chapel)
 "iVc" = (
@@ -18337,12 +18477,13 @@
 /turf/open/floor/blocks/stonered,
 /area/indoors/town/garrison)
 "jFe" = (
-/obj/structure/window,
-/obj/structure/curtain/bounty/dir{
-	dir = 1
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
 	},
-/turf/open/floor/church/purple,
-/area/indoors/town/church)
+/obj/structure/fluff/railing/tall/retaining/stone,
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "jFg" = (
 /obj/structure/door/window{
 	name = "Hand's Chambers"
@@ -18607,6 +18748,18 @@
 	},
 /turf/open/floor/church/green,
 /area/indoors/town/dwarfin/shared)
+"jKQ" = (
+/obj/structure/table/wood/cloth/red,
+/obj/item/reagent_containers/glass/cup/silver{
+	pixel_x = -5;
+	pixel_y = 6
+	},
+/obj/machinery/light/fueled/wallfire/candle/silver{
+	pixel_y = 12;
+	pixel_x = 8
+	},
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/church)
 "jLk" = (
 /obj/effect/decal/borderfall{
 	dir = 1
@@ -18618,7 +18771,10 @@
 /area/indoors/town/keep/magician)
 "jLx" = (
 /obj/machinery/light/fueled/torchholder/metal_torch/east,
-/turf/open/floor/churchmarble,
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
+	},
+/turf/open/floor/churchmarble/violet,
 /area/indoors/town/church/inquisition)
 "jLP" = (
 /obj/effect/decal/cleanable/dirt,
@@ -18914,21 +19070,8 @@
 /turf/open/floor/ruinedwood/turned,
 /area/indoors/town/keep/throne)
 "jUF" = (
-/obj/structure/mirror{
-	pixel_x = -32;
-	pixel_y = 0
-	},
-/obj/item/reagent_containers/glass/cup/silver{
-	pixel_x = -5;
-	pixel_y = 6
-	},
-/obj/item/candle/yellow/lit{
-	pixel_x = 8;
-	pixel_y = 11
-	},
-/obj/item/book/bibble,
-/obj/structure/table/wood/plain_alt,
-/turf/open/floor/ruinedwood/chevron,
+/obj/structure/fake_machine/scomm/l,
+/turf/open/floor/carpet/red,
 /area/indoors/town/church)
 "jUW" = (
 /obj/structure/carpet/purple,
@@ -19092,6 +19235,10 @@
 /obj/structure/table/church/m,
 /turf/open/floor/church,
 /area/indoors/town/church/chapel)
+"jZP" = (
+/obj/machinery/light/fueled/wallfire/candle/r,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/church)
 "jZU" = (
 /obj/structure/stairs/stone{
 	dir = 1
@@ -19685,7 +19832,8 @@
 /obj/machinery/light/fueled/torchholder/metal_torch{
 	pixel_y = 32
 	},
-/turf/open/floor/churchmarble,
+/obj/structure/fluff/walldeco/church/line,
+/turf/open/floor/churchmarble/violet,
 /area/indoors/town/church/inquisition)
 "kpJ" = (
 /obj/structure/fluff/railing/tall/retaining{
@@ -19975,6 +20123,14 @@
 	},
 /turf/open/floor/twig,
 /area/outdoors/town/roofs)
+"kzb" = (
+/obj/structure/fluff/walldeco/bath/wallpipes{
+	dir = 1;
+	pixel_x = -16;
+	pixel_y = 20
+	},
+/turf/open/water/bath,
+/area/indoors/town/church)
 "kzh" = (
 /obj/structure/carpet/purple,
 /turf/open/floor/carpet/red,
@@ -20539,8 +20695,10 @@
 /turf/open/floor/grass/cold,
 /area/outdoors/town/neighborhood/east)
 "kUZ" = (
-/obj/structure/fluff/railing/border{
-	dir = 5
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 4.2;
+	pixel_y = 14
 	},
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/church/chapel)
@@ -20633,7 +20791,7 @@
 /turf/open/floor/wood,
 /area/indoors/town/keep/throne)
 "lag" = (
-/obj/structure/fluff/railing/wood,
+/obj/structure/fluff/railing/tall/retaining,
 /turf/open/openspace,
 /area/indoors/town/church/chapel)
 "law" = (
@@ -20750,6 +20908,13 @@
 	},
 /turf/open/floor/blocks/paving,
 /area/indoors/town/keep/library)
+"leO" = (
+/obj/structure/fluff/hanging_banners/church,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "lfg" = (
 /turf/open/floor/churchmarble,
 /area/indoors/town/church/chapel)
@@ -20803,6 +20968,13 @@
 "lip" = (
 /turf/open/openspace,
 /area/outdoors/mountains)
+"lis" = (
+/obj/structure/chair/bench/church/r{
+	dir = 1
+	},
+/obj/structure/carpet/purple,
+/turf/open/floor/church,
+/area/indoors/town/church/chapel)
 "liE" = (
 /obj/structure/fake_machine/drugmachine,
 /turf/open/floor/tile/brownbrick,
@@ -20901,6 +21073,13 @@
 /obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/wood,
 /area/indoors/town/tavern/saiga)
+"llu" = (
+/obj/machinery/light/fueled/wallfire/candle{
+	pixel_x = 32;
+	pixel_y = 0
+	},
+/turf/open/floor/churchrough,
+/area/indoors/town/church/chapel)
 "llB" = (
 /obj/machinery/light/fueled/torchholder/c,
 /obj/effect/decal/cleanable/dirt/dust,
@@ -21080,10 +21259,11 @@
 /turf/open/floor/churchmarble,
 /area/indoors/town/church/crypt)
 "lsL" = (
-/obj/structure/fluff/railing/border{
-	dir = 5
+/obj/structure/table/wood/cloth/red,
+/obj/item/reagent_containers/glass/carafe/silver/redwine{
+	pixel_y = 4
 	},
-/turf/open/floor/ruinedwood,
+/turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/church)
 "lsO" = (
 /obj/effect/decal/shadow_floor{
@@ -21168,7 +21348,6 @@
 	pixel_y = -5
 	},
 /obj/machinery/light/fueled/wallfire/candle/l,
-/obj/machinery/light/fueled/wallfire/candle,
 /turf/open/floor/churchrough,
 /area/indoors/town/church/chapel)
 "lvb" = (
@@ -21222,7 +21401,7 @@
 /obj/structure/door/stone{
 	name = "Church"
 	},
-/turf/open/floor/blocks/green,
+/turf/open/floor/concrete,
 /area/indoors/town/church)
 "lwQ" = (
 /obj/structure/door/window{
@@ -21270,10 +21449,10 @@
 /turf/open/water/ocean,
 /area/indoors/shelter/town)
 "lyv" = (
-/obj/structure/fluff/railing/border,
-/obj/structure/fluff/railing/border{
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 8
 	},
+/obj/structure/fluff/railing/tall/retaining/stone,
 /turf/open/openspace,
 /area/indoors/town/church/inquisition)
 "lyA" = (
@@ -21732,6 +21911,13 @@
 /obj/structure/fluff/walldeco/wantedposter/l,
 /turf/open/floor/wood,
 /area/indoors/town/steward)
+"lHo" = (
+/obj/structure/chair/bench/church{
+	dir = 1
+	},
+/obj/structure/carpet,
+/turf/open/floor/church,
+/area/indoors/town/church/chapel)
 "lHp" = (
 /obj/machinery/light/fueled/lanternpost{
 	dir = 4;
@@ -22233,8 +22419,10 @@
 /area/indoors/town/tavern)
 "lWR" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/fluff/railing/border{
-	dir = 9
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 4.2;
+	pixel_y = 14
 	},
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/town/church/chapel)
@@ -22436,6 +22624,9 @@
 /area/indoors/town/garrison)
 "mbM" = (
 /obj/structure/window/stained/yellow,
+/obj/structure/curtain/redcurtainold/dir{
+	dir = 1
+	},
 /turf/open/floor/ruinedwood/alt,
 /area/indoors/town/church/chapel)
 "mbX" = (
@@ -22523,6 +22714,12 @@
 /obj/effect/landmark/start/watchman,
 /turf/open/floor/ruinedwood/turned,
 /area/indoors/town/keep/garrison)
+"meg" = (
+/obj/structure/bed/wool/double,
+/obj/item/bedsheet/fabric_double,
+/obj/machinery/light/fueled/wallfire/candle/r,
+/turf/open/floor/carpet/royalblack,
+/area/indoors/town/church)
 "meB" = (
 /obj/structure/chair/bench/couchablack,
 /obj/machinery/light/fueled/torchholder/metal_torch/east,
@@ -22985,10 +23182,12 @@
 /turf/open/floor/dirt,
 /area/under/town/basement/smugglers_tunnels)
 "mqr" = (
-/obj/structure/table/wood/plain_alt,
-/obj/item/clothing/head/priestmask,
-/turf/open/floor/ruinedwood/chevron,
-/area/indoors/town/church)
+/obj/structure/chair/bench/church/mid{
+	dir = 1
+	},
+/obj/structure/carpet/purple,
+/turf/open/floor/church,
+/area/indoors/town/church/chapel)
 "mqt" = (
 /obj/structure/flora/ausbushes/reedbush,
 /obj/structure/fluff/railing/tall/retaining,
@@ -23003,9 +23202,6 @@
 /area/outdoors/town/docksmortimer)
 "mqH" = (
 /obj/structure/bed/hay,
-/obj/structure/curtain/bounty/dir{
-	dir = 4
-	},
 /obj/machinery/light/fueled/wallfire/candle{
 	pixel_x = -32;
 	pixel_y = 0
@@ -23243,7 +23439,10 @@
 /turf/open/floor/metal,
 /area/under/cavewet)
 "mws" = (
-/obj/structure/carpet/green,
+/obj/structure/chair/wood/alt/chair3{
+	dir = 4
+	},
+/obj/structure/carpet,
 /turf/open/floor/church/purple,
 /area/indoors/town/church)
 "mww" = (
@@ -23539,8 +23738,8 @@
 /turf/open/floor/grass/cold,
 /area/outdoors/exposed)
 "mGW" = (
-/obj/effect/landmark/start/churchling,
-/turf/open/floor/church/purple,
+/obj/structure/bookcase/random/myths,
+/turf/open/floor/carpet/purple,
 /area/indoors/town/church)
 "mHm" = (
 /obj/structure/fluff/railing/border,
@@ -23603,10 +23802,18 @@
 /turf/open/floor/churchrough/purple,
 /area/indoors/town/church)
 "mJe" = (
-/obj/structure/chair/wood/alt/chair3{
-	dir = 8
+/obj/structure/fluff/railing/wood{
+	dir = 4
 	},
-/turf/open/floor/ruinedwood/chevron,
+/obj/structure/closet/crate/crafted_closet/inn,
+/obj/item/reagent_containers/glass/bucket/wooden/alter,
+/obj/item/natural/cloth,
+/obj/item/soap/bath{
+	pixel_x = 1
+	},
+/obj/item/perfume/random,
+/obj/item/clothing/shirt/tunic/colored/random,
+/turf/open/floor/tile/bath,
 /area/indoors/town/church)
 "mJg" = (
 /obj/structure/fluff/walldeco/vinez,
@@ -23625,10 +23832,11 @@
 /turf/open/floor/ruinedwood/two,
 /area/indoors/shelter/town)
 "mJn" = (
-/obj/structure/curtain/bounty/dir{
-	dir = 4
+/obj/structure/door/stone{
+	name = "Commons"
 	},
-/turf/open/floor/churchmarble,
+/obj/effect/mapping_helpers/access/keyset/church/general,
+/turf/open/floor/church/purple,
 /area/indoors/town/church)
 "mJu" = (
 /obj/structure/table/vtable/v2,
@@ -24108,14 +24316,11 @@
 /turf/open/floor/church,
 /area/indoors/town/keep/kitchen)
 "mWJ" = (
-/obj/structure/fluff/railing/border{
-	dir = 5
+/obj/structure/rack/shelf{
+	pixel_y = 5
 	},
-/obj/structure/fluff/railing/wood{
-	dir = 4
-	},
-/turf/open/floor/ruinedwood/darker,
-/area/indoors/town/church/chapel)
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/church)
 "mXb" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/carpet/blue,
@@ -24392,6 +24597,10 @@
 /obj/machinery/light/fueled/torchholder/r,
 /turf/open/floor/church/green,
 /area/indoors/town/keep/garrison)
+"ngy" = (
+/obj/structure/fluff/walldeco/painting/moon,
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/church)
 "ngD" = (
 /obj/structure/flora/grass/herb/artemisia,
 /obj/structure/flora/grass/herb/symphitum,
@@ -24848,6 +25057,13 @@
 	},
 /turf/closed/wall/mineral/stonebrick,
 /area/indoors/town/church)
+"nvR" = (
+/obj/structure/window/stained/yellow,
+/obj/structure/curtain/greencurtainold/dir{
+	dir = 4
+	},
+/turf/open/floor/churchmarble,
+/area/indoors/town/church)
 "nvS" = (
 /turf/open/floor/ruinedwood,
 /area/outdoors/town/neighborhood/west)
@@ -24984,6 +25200,9 @@
 /area/indoors/town/church)
 "nAR" = (
 /obj/structure/window/stained/yellow,
+/obj/structure/curtain/purplecurtainold/dir{
+	dir = 1
+	},
 /turf/open/floor/church,
 /area/indoors/town/church/chapel)
 "nAT" = (
@@ -25143,7 +25362,7 @@
 /area/indoors/town/keep/library)
 "nGf" = (
 /obj/structure/window/stained/yellow,
-/obj/structure/curtain/bounty/dir{
+/obj/structure/curtain/redcurtainold/dir{
 	dir = 1
 	},
 /turf/open/floor/metal,
@@ -25228,7 +25447,8 @@
 	name = "Templar Quarter"
 	},
 /obj/effect/mapping_helpers/access/keyset/church/general,
-/turf/open/floor/church,
+/obj/effect/mapping_helpers/access/locker,
+/turf/open/floor/concrete,
 /area/indoors/town/church)
 "nJp" = (
 /obj/item/reagent_containers/glass/bucket/wooden{
@@ -25794,7 +26014,10 @@
 /turf/open/floor/ruinedwood,
 /area/indoors/town/keep/magician)
 "obC" = (
-/obj/structure/fluff/railing/border{
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 8
 	},
 /turf/open/openspace,
@@ -25891,9 +26114,9 @@
 /turf/open/floor/wood/nosmooth,
 /area/outdoors/town/roofs)
 "oeu" = (
-/obj/structure/table/wood/plain_alt,
-/obj/machinery/light/fueled/wallfire/candle/r,
-/turf/open/floor/ruinedwood/chevron,
+/obj/structure/toilet/filled,
+/obj/structure/curtain/browncurtainold,
+/turf/open/floor/tile/brick,
 /area/indoors/town/church)
 "oeA" = (
 /obj/structure/door{
@@ -26207,8 +26430,8 @@
 /turf/open/floor/grass/cold,
 /area/outdoors/town)
 "onb" = (
-/obj/machinery/light/fueled/torchholder/c,
 /obj/structure/toilet/filled,
+/obj/machinery/light/fueled/wallfire/candle/weak,
 /turf/open/floor/blocks/green,
 /area/indoors/town/church)
 "onc" = (
@@ -26285,7 +26508,7 @@
 /area/indoors/town/clinic_large/apothecary)
 "onN" = (
 /obj/structure/window/stained/yellow,
-/obj/structure/curtain/bounty/dir{
+/obj/structure/curtain/redcurtainold/dir{
 	dir = 4
 	},
 /turf/open/floor/metal,
@@ -26399,9 +26622,8 @@
 /turf/open/floor/grass/healthy,
 /area/outdoors/exposed/magiciantower/garden)
 "orw" = (
-/obj/structure/table/wood,
-/obj/item/candle/yellow,
-/turf/open/floor/church/purple,
+/obj/structure/bookcase/random/legends,
+/turf/open/floor/carpet/purple,
 /area/indoors/town/church)
 "orO" = (
 /mob/living/simple_animal/hostile/retaliate/cow,
@@ -26591,10 +26813,10 @@
 /turf/open/openspace,
 /area/outdoors/town)
 "owQ" = (
-/obj/structure/window,
-/obj/structure/curtain/bounty/dir{
+/obj/structure/curtain/purplecurtainold/dir{
 	dir = 8
 	},
+/obj/structure/window/stained/yellow,
 /turf/open/floor/church/purple,
 /area/indoors/town/church)
 "oxb" = (
@@ -27959,20 +28181,12 @@
 /turf/open/floor/church,
 /area/indoors/town/keep/magician/basement)
 "pqh" = (
-/obj/structure/closet/crate/crafted_closet{
-	lockid = "butler"
+/obj/structure/well/fountain/sink,
+/obj/structure/mirror,
+/obj/structure/fluff/railing/wood{
+	dir = 8
 	},
-/obj/item/clothing/cloak/stole/red,
-/obj/item/clothing/cloak/chasuble,
-/obj/item/storage/backpack/satchel,
-/obj/item/weapon/polearm/woodstaff/aries,
-/obj/machinery/light/fueled/wallfire/candle{
-	pixel_x = 32;
-	pixel_y = 0
-	},
-/obj/item/clothing/cloak/stole,
-/obj/item/clothing/cloak/stole/purple,
-/turf/open/floor/ruinedwood/chevron,
+/turf/open/floor/tile/bath,
 /area/indoors/town/church)
 "pqi" = (
 /obj/structure/closet/crate/crafted_closet,
@@ -28122,7 +28336,10 @@
 /turf/open/floor/cobble,
 /area/indoors/town/keep/garrison)
 "ptn" = (
-/obj/structure/fluff/railing/border{
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 4
 	},
 /turf/open/openspace,
@@ -28987,7 +29204,7 @@
 /obj/structure/chair/bench/church{
 	dir = 1
 	},
-/obj/structure/carpet/red,
+/obj/structure/carpet/cyan,
 /turf/open/floor/church,
 /area/indoors/town/church/chapel)
 "pPz" = (
@@ -29159,9 +29376,7 @@
 /turf/open/floor/church,
 /area/indoors/town/church/inquisition)
 "pWr" = (
-/obj/machinery/light/fueled/wallfire/big_fireplace{
-	pixel_y = -3
-	},
+/obj/machinery/light/fueled/wallfire/big_fireplace,
 /turf/closed/wall/mineral/stonebrick,
 /area/indoors/town/church)
 "pWK" = (
@@ -29252,9 +29467,9 @@
 /turf/open/floor/twig,
 /area/under/cavewet)
 "pYN" = (
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/ruinedwood/chevron,
-/area/indoors/town/church)
+/obj/structure/fluff/railing/tall/retaining/stone,
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "pZf" = (
 /obj/machinery/light/fueled/wallfire{
 	pixel_y = 32
@@ -29594,6 +29809,23 @@
 /obj/structure/fake_machine/scomm,
 /turf/open/floor/wood,
 /area/indoors/town/tavern)
+"qku" = (
+/obj/structure/table/wood/folding,
+/obj/structure/carpet,
+/obj/item/reagent_containers/glass/cup/shell{
+	pixel_x = 2;
+	pixel_y = 6
+	},
+/obj/item/reagent_containers/glass/cup/shell{
+	pixel_x = -6;
+	pixel_y = 4
+	},
+/obj/item/reagent_containers/glass/carafe/teapot/shell{
+	pixel_x = 5;
+	pixel_y = 3
+	},
+/turf/open/floor/church/purple,
+/area/indoors/town/church)
 "qky" = (
 /obj/structure/fluff/railing/border{
 	dir = 9
@@ -29757,7 +29989,7 @@
 /obj/structure/fluff/walldeco/church/line{
 	dir = 8
 	},
-/obj/effect/landmark/observer_start,
+/obj/effect/landmark/start/gmtemplar,
 /turf/open/floor/church/purple,
 /area/indoors/town/church/chapel)
 "qpv" = (
@@ -29791,6 +30023,9 @@
 	dir = 8
 	},
 /obj/structure/ladder,
+/obj/structure/curtain/greencurtainold/dir{
+	dir = 4
+	},
 /turf/open/floor/ruinedwood,
 /area/indoors/town/church)
 "qqt" = (
@@ -29928,7 +30163,7 @@
 /area/indoors/town/keep/knight)
 "qtz" = (
 /obj/structure/fluff/hanging_banners/church,
-/obj/structure/fluff/railing/border{
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 8
 	},
 /turf/open/openspace,
@@ -30366,6 +30601,15 @@
 /obj/machinery/light/fueledstreet/blue/wall,
 /turf/open/floor/ruinedwood/turned/alt,
 /area/outdoors/town/roofs)
+"qFI" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
+	},
+/turf/open/floor/church/purple,
+/area/indoors/town/church)
 "qFR" = (
 /obj/machinery/light/fueled/wallfire/candle/r,
 /obj/structure/door/weak/bolt{
@@ -30469,14 +30713,6 @@
 "qJQ" = (
 /obj/structure/table/wood,
 /obj/item/reagent_containers/glass/cup/wooden{
-	pixel_x = 6;
-	pixel_y = -5
-	},
-/obj/item/reagent_containers/glass/cup/wooden{
-	pixel_x = -5;
-	pixel_y = -3
-	},
-/obj/item/reagent_containers/glass/cup/wooden{
 	pixel_x = -8;
 	pixel_y = 9
 	},
@@ -30492,6 +30728,14 @@
 	},
 /obj/structure/fluff/walldeco/church/line{
 	dir = 1
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_x = -5;
+	pixel_y = -3
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_x = 6;
+	pixel_y = -5
 	},
 /turf/open/floor/church,
 /area/indoors/town/church)
@@ -30527,9 +30771,6 @@
 /area/indoors/town/clinic_large/feldsher)
 "qLj" = (
 /obj/structure/bed/hay,
-/obj/structure/curtain/bounty/dir{
-	dir = 4
-	},
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/ruinedwood,
 /area/indoors/town/church)
@@ -30612,6 +30853,10 @@
 	},
 /turf/open/floor/metal/alt,
 /area/indoors/town/keep/magician/greenhouse)
+"qNm" = (
+/obj/machinery/light/fueled/wallfire/candle/weak/r,
+/turf/open/floor/tile/bath,
+/area/indoors/town/church)
 "qNV" = (
 /obj/structure/chair/wood/alt/chair_noble/red,
 /obj/effect/decal/cleanable/dirt/dust,
@@ -31180,7 +31425,7 @@
 /area/indoors/town/keep/kitchen)
 "rlC" = (
 /obj/structure/window/stained/yellow,
-/obj/structure/curtain/bounty/dir,
+/obj/structure/curtain/redcurtainold/dir,
 /turf/open/floor/metal,
 /area/indoors/town/church/inquisition)
 "rlI" = (
@@ -31402,10 +31647,6 @@
 /turf/open/floor/ruinedwood/turned/alt,
 /area/indoors/town/keep/magician)
 "rsg" = (
-/obj/machinery/light/fueled/wallfire/candle{
-	pixel_x = 32;
-	pixel_y = 0
-	},
 /obj/structure/chair/wood/alt/chair_noble/red,
 /turf/open/floor/carpet/royalblack,
 /area/indoors/town/church/chapel)
@@ -31633,6 +31874,13 @@
 "rBe" = (
 /turf/open/floor/blocks/newstone,
 /area/indoors/town/keep/knight)
+"rBL" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/walldeco/church/line{
+	dir = 4
+	},
+/turf/open/floor/church/purple,
+/area/indoors/town/church)
 "rBM" = (
 /obj/effect/decal/borderfall{
 	dir = 1
@@ -32022,10 +32270,8 @@
 /turf/closed/wall/mineral/stone/moss,
 /area/indoors/town/tavern/saiga)
 "rQQ" = (
-/obj/structure/fluff/railing/border{
-	dir = 1
-	},
-/turf/open/floor/ruinedwood/darker,
+/obj/structure/fluff/walldeco/churchbanner,
+/turf/closed/wall/mineral/stonebrick,
 /area/indoors/town/church/chapel)
 "rRu" = (
 /obj/structure/fluff/railing/wood{
@@ -32089,7 +32335,11 @@
 /turf/open/floor/dirt,
 /area/under/cavewet)
 "rTR" = (
-/turf/open/floor/ruinedwood/chevron,
+/obj/structure/closet/crate/chest/neu_iron,
+/obj/item/reagent_containers/food/snacks/produce/fruit/apple,
+/obj/item/book/bibble,
+/obj/item/quicksilver/luxinfused,
+/turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/church)
 "rTZ" = (
 /obj/structure/table/wood,
@@ -32210,10 +32460,10 @@
 /turf/open/floor/carpet/red,
 /area/indoors/town/tavern)
 "rYw" = (
-/obj/structure/table/wood/plain_alt,
-/obj/item/clothing/head/veiled,
-/obj/item/clothing/cloak/poncho,
-/turf/open/floor/ruinedwood/chevron,
+/obj/structure/fake_machine/mail/r{
+	mailtag = "Bishop"
+	},
+/turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/church)
 "rYU" = (
 /obj/structure/fluff/steamvent,
@@ -32442,7 +32692,10 @@
 /obj/effect/decal/borderfall{
 	dir = 1
 	},
-/obj/effect/landmark/start/gmtemplar,
+/obj/machinery/light/fueled/firebowl/church{
+	name = "holy brazier";
+	desc = "A brazier of holy fire. Each major temple dedicated to the Aspects possesses one of these - lit by an ember brought from the Worldflame Island, and ever-tended so that it never goes out. Symbolising the Worldflame itself, this beacon represents the balance that the Aspects bring to the world; and the light of hope which burns in the breast of all the faithful, which sustains the Aspects in turn. Fear no dark, children of the Aspects; for the dawn shall always come."
+	},
 /turf/open/floor/church/purple,
 /area/indoors/town/church/chapel)
 "sgv" = (
@@ -32518,6 +32771,15 @@
 	},
 /turf/open/floor/ruinedwood/turned/alt,
 /area/outdoors/town)
+"siW" = (
+/obj/structure/curtain/greencurtainold/dir{
+	dir = 8
+	},
+/obj/structure/window/openclose{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/church)
 "siY" = (
 /obj/structure/flora/tree/dead_bush,
 /turf/open/floor/grass/cold,
@@ -32531,11 +32793,8 @@
 /turf/open/floor/snow,
 /area/outdoors/exposed)
 "sjc" = (
-/obj/structure/fake_machine/scomm{
-	pixel_x = -32;
-	pixel_y = 0
-	},
-/turf/open/floor/carpet/royalblack,
+/obj/structure/fluff/steamvent,
+/turf/open/floor/tile/bath,
 /area/indoors/town/church)
 "sjl" = (
 /obj/machinery/light/fueled/torchholder/r,
@@ -33849,6 +34108,9 @@
 "tax" = (
 /obj/structure/window/stained/yellow,
 /obj/structure/fluff/walldeco/vinez/blue,
+/obj/structure/curtain/greencurtainold/dir{
+	dir = 4
+	},
 /turf/open/floor/churchmarble,
 /area/indoors/town/church/chapel)
 "taC" = (
@@ -34107,6 +34369,11 @@
 "thl" = (
 /turf/open/floor/dirt,
 /area/indoors/town/keep/magician/basement)
+"thv" = (
+/obj/structure/window/openclose,
+/obj/structure/curtain/redcurtainold/dir,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/church)
 "thE" = (
 /obj/structure/table/wood,
 /obj/structure/fluff/clutter/tablecloth/sun,
@@ -34383,6 +34650,16 @@
 	},
 /turf/open/floor/ruinedwood/two,
 /area/outdoors/exposed)
+"tql" = (
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/turf/open/openspace,
+/area/indoors/town/church/chapel)
 "tqq" = (
 /obj/structure/rack/shelf/biggest,
 /obj/item/clothing/shoes/nobleboot/thighboots{
@@ -34984,6 +35261,14 @@
 /obj/machinery/light/fueled/wallfire/candle,
 /turf/open/floor/ruinedwood/two,
 /area/indoors/town/keep)
+"tKi" = (
+/obj/structure/fermentation_keg/water,
+/obj/structure/fluff/walldeco/painting/dawn{
+	pixel_y = 32
+	},
+/obj/machinery/light/fueled/wallfire/candle/r,
+/turf/open/floor/church/purple,
+/area/indoors/town/church)
 "tKo" = (
 /turf/open/floor/ruinedwood,
 /area/under/town/sewer)
@@ -35084,9 +35369,6 @@
 /area/indoors/town/cell)
 "tNE" = (
 /obj/structure/bed/hay,
-/obj/structure/curtain/bounty/dir{
-	dir = 4
-	},
 /turf/open/floor/ruinedwood,
 /area/indoors/town/church)
 "tNN" = (
@@ -35095,6 +35377,15 @@
 /obj/item/clothing/cloak/apron/maid,
 /turf/open/floor/ruinedwood/two,
 /area/indoors/town/keep)
+"tNT" = (
+/obj/structure/curtain/purplecurtainold{
+	name = "library curtain"
+	},
+/obj/structure/fluff/walldeco/church/line{
+	dir = 8
+	},
+/turf/open/floor/church/purple,
+/area/indoors/town/church)
 "tNU" = (
 /turf/open/water/ocean,
 /area/under/town/basement/smugglers_den)
@@ -35544,7 +35835,7 @@
 /obj/structure/chair/bench/church/mid{
 	dir = 1
 	},
-/obj/structure/carpet/red,
+/obj/structure/carpet/cyan,
 /turf/open/floor/church,
 /area/indoors/town/church/chapel)
 "udi" = (
@@ -35674,14 +35965,12 @@
 /turf/open/floor/concrete,
 /area/indoors/town/church)
 "uhp" = (
-/obj/structure/fluff/railing/border{
-	dir = 9
-	},
-/obj/structure/fluff/railing/wood{
+/obj/structure/fluff/walldeco/church/line{
 	dir = 8
 	},
-/turf/open/floor/ruinedwood/darker,
-/area/indoors/town/church/chapel)
+/obj/structure/fluff/walldeco/church/line,
+/turf/open/floor/churchmarble/violet,
+/area/indoors/town/church/inquisition)
 "uhs" = (
 /obj/structure/closet/crate/chest/neu_iron{
 	name = "Fire chest"
@@ -35929,15 +36218,10 @@
 /turf/open/floor/cobblerock,
 /area/under/town/sewer)
 "uqC" = (
-/obj/structure/closet/crate/crafted_closet,
-/obj/item/reagent_containers/glass/bottle/manapot,
-/obj/item/reagent_containers/food/snacks/produce/fruit/apple,
-/obj/machinery/light/fueled/wallfire/candle{
-	pixel_x = 32;
-	pixel_y = 0
-	},
-/turf/open/floor/carpet/royalblack,
-/area/indoors/town/church)
+/obj/structure/window/stained/yellow,
+/obj/structure/curtain/bluecurtainold/dir,
+/turf/open/floor/ruinedwood/alt,
+/area/indoors/town/church/chapel)
 "uqH" = (
 /obj/structure/fluff/walldeco/vinez/blue,
 /turf/closed/wall/mineral/stone/window/moss,
@@ -36671,7 +36955,7 @@
 /area/outdoors/exposed)
 "uLO" = (
 /obj/structure/window/stained/yellow,
-/obj/structure/curtain/bounty/dir{
+/obj/structure/curtain/redcurtainold/dir{
 	dir = 8
 	},
 /turf/open/floor/metal,
@@ -36971,11 +37255,9 @@
 /turf/open/floor/church/pale,
 /area/indoors/town/steward)
 "uVJ" = (
-/obj/structure/fluff/walldeco/church/line{
-	dir = 4
-	},
-/turf/open/floor/churchmarble,
-/area/indoors/town/church/inquisition)
+/obj/structure/bookcase/random/archive,
+/turf/open/floor/carpet/purple,
+/area/indoors/town/church)
 "uWs" = (
 /obj/structure/fluff/railing/border{
 	dir = 8
@@ -37756,7 +38038,10 @@
 /turf/open/floor/ruinedwood/turned/alt,
 /area/indoors/town/keep/magician)
 "vuv" = (
-/obj/structure/fluff/railing/border{
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining/stone{
 	dir = 4
 	},
 /turf/open/openspace,
@@ -37796,13 +38081,8 @@
 /turf/open/openspace,
 /area/outdoors/town/roofs)
 "vvX" = (
-/obj/structure/door/viewport{
-	dir = 4;
-	name = "Priest's Room"
-	},
-/obj/effect/mapping_helpers/access/keyset/church/priest,
-/obj/effect/mapping_helpers/access/locker,
-/turf/open/floor/ruinedwood,
+/obj/structure/sign/property_sign/claim,
+/turf/closed/wall/mineral/stonebrick,
 /area/indoors/town/church)
 "vwj" = (
 /obj/structure/flora/tree/stump/pine,
@@ -37832,6 +38112,13 @@
 	},
 /turf/closed/wall/mineral/stonebrick,
 /area/under/town/basement)
+"vxp" = (
+/obj/structure/door/weak/bolt{
+	dir = 4;
+	name = "Bath"
+	},
+/turf/open/floor/tile/bath,
+/area/indoors/town/church)
 "vxs" = (
 /obj/structure/ladder,
 /turf/open/floor/greenstone,
@@ -37883,6 +38170,13 @@
 /obj/machinery/light/fueled/torchholder/r,
 /turf/open/floor/tile/diamond/blue,
 /area/indoors/town/keep)
+"vyU" = (
+/obj/structure/window/stained/yellow,
+/obj/structure/curtain/redcurtainold/dir{
+	dir = 1
+	},
+/turf/open/floor/churchmarble,
+/area/indoors/town/church/chapel)
 "vyX" = (
 /obj/structure/carpet/blue,
 /turf/open/floor/churchbrick,
@@ -38301,6 +38595,13 @@
 "vLc" = (
 /turf/open/floor/church,
 /area/indoors/town/church/inquisition)
+"vLj" = (
+/obj/structure/chair/bench/church/mid{
+	dir = 1
+	},
+/obj/structure/carpet,
+/turf/open/floor/church,
+/area/indoors/town/church/chapel)
 "vLk" = (
 /obj/structure/table/wood{
 	icon_state = "longtable_mid";
@@ -38695,6 +38996,15 @@
 /obj/machinery/light/fueled/torchholder/r,
 /turf/open/floor/ruinedwood,
 /area/indoors/town/shop)
+"vYQ" = (
+/obj/structure/door/viewport{
+	dir = 4;
+	name = "Bishop's Quarters"
+	},
+/obj/effect/mapping_helpers/access/keyset/church/priest,
+/obj/effect/mapping_helpers/access/locker,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/church)
 "vZb" = (
 /obj/structure/table/stone_small,
 /obj/item/clothing/head/peaceflower{
@@ -38770,7 +39080,14 @@
 /obj/structure/fluff/statue/knight/interior/r,
 /turf/open/floor/grass/cold,
 /area/outdoors/town/plaza)
+"wbB" = (
+/obj/structure/carpet/navy,
+/turf/open/floor/church/purple,
+/area/indoors/town/church)
 "wbF" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 1
+	},
 /turf/open/openspace,
 /area/indoors/town/church/inquisition)
 "wbR" = (
@@ -39316,6 +39633,13 @@
 	},
 /turf/closed/wall/mineral/stone/moss,
 /area/under/town/basement/smugglers_tunnels)
+"wrv" = (
+/obj/structure/window/stained/yellow,
+/obj/structure/curtain/greencurtainold/dir{
+	dir = 4
+	},
+/turf/open/floor/churchrough,
+/area/indoors/town/church/chapel)
 "wrA" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/ruinedwood/darker,
@@ -39575,8 +39899,8 @@
 /turf/closed/wall/mineral/stonebrick,
 /area/indoors/town/garrison/lieutenant)
 "wBg" = (
-/obj/machinery/light/fueled/wallfire/candle/r,
 /obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/wallfire/candle,
 /turf/open/floor/church/purple,
 /area/indoors/town/church)
 "wBm" = (
@@ -39734,7 +40058,7 @@
 /turf/open/openspace,
 /area/indoors/town/vault)
 "wHd" = (
-/obj/structure/fluff/railing/border,
+/obj/structure/fluff/railing/tall/retaining/stone,
 /turf/open/openspace,
 /area/indoors/town/church/inquisition)
 "wHP" = (
@@ -40057,7 +40381,7 @@
 	},
 /obj/effect/mapping_helpers/access/keyset/church/general,
 /obj/effect/mapping_helpers/access/locker,
-/turf/open/floor/blocks,
+/turf/open/floor/concrete,
 /area/indoors/town/church)
 "wSa" = (
 /obj/structure/fluff/railing/wood,
@@ -40147,6 +40471,13 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/ruinedwood/alt,
 /area/indoors/town/clinic_large)
+"wUf" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/turf/open/floor/church/purple,
+/area/indoors/town/church)
 "wUj" = (
 /obj/structure/flora/grass/water,
 /turf/open/water/ocean,
@@ -40471,10 +40802,10 @@
 /turf/open/floor/wood,
 /area/indoors/town/steward)
 "xcb" = (
-/obj/structure/fluff/railing/border{
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/walldeco/church/line{
 	dir = 4
 	},
-/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/ruinedwood,
 /area/indoors/town/church)
 "xch" = (
@@ -40864,6 +41195,9 @@
 	icon_state = "barsbent";
 	layer = 2.81
 	},
+/obj/structure/curtain/redcurtainold/dir{
+	dir = 4
+	},
 /turf/open/floor/cobble,
 /area/indoors/town/church)
 "xoY" = (
@@ -41044,9 +41378,22 @@
 /turf/open/floor/naturalstone,
 /area/indoors/town/keep/hand)
 "xvZ" = (
-/obj/effect/decal/carpet,
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/ruinedwood,
+/obj/structure/closet/crate/crafted_closet/inn/south{
+	density = 0
+	},
+/obj/item/clothing/head/veiled,
+/obj/item/clothing/cloak/poncho,
+/obj/item/storage/backpack/satchel,
+/obj/item/clothing/cloak/chasuble,
+/obj/item/clothing/cloak/stole/red,
+/obj/item/clothing/cloak/stole/purple,
+/obj/item/clothing/cloak/stole,
+/obj/item/weapon/polearm/woodstaff/aries,
+/obj/item/clothing/shirt/robe/priest,
+/obj/item/clothing/shirt/undershirt/priest,
+/obj/item/clothing/head/priestmask,
+/obj/item/scomstone,
+/turf/open/floor/carpet/royalblack,
 /area/indoors/town/church)
 "xwc" = (
 /obj/effect/landmark/house_spot{
@@ -41101,7 +41448,21 @@
 /turf/open/floor/snow,
 /area/outdoors/exposed)
 "xxg" = (
-/obj/effect/decal/carpet/square,
+/obj/structure/fluff/moonrug{
+	pixel_y = -26;
+	pixel_x = -6
+	},
+/obj/structure/bed/wool/pillow/navy/regal{
+	pixel_y = -8;
+	pixel_x = 16
+	},
+/obj/item/pillow/navy/regal{
+	pixel_y = 8
+	},
+/obj/structure/fluff/clutter/books{
+	pixel_y = 12;
+	pixel_x = 18
+	},
 /turf/open/floor/church/purple,
 /area/indoors/town/church)
 "xxv" = (
@@ -41509,6 +41870,12 @@
 /obj/structure/barricade/wooden,
 /turf/open/floor/ruinedwood,
 /area/indoors/town/keep/magician)
+"xLk" = (
+/obj/structure/fluff/walldeco/church/line{
+	dir = 1
+	},
+/turf/open/floor/church/purple,
+/area/indoors/town/church)
 "xLu" = (
 /obj/structure/flora/grass/water,
 /turf/open/water/ocean/abyss,
@@ -41890,13 +42257,11 @@
 /turf/open/water/ocean,
 /area/outdoors/beach)
 "xYl" = (
-/obj/structure/fluff/railing/border{
-	dir = 6
+/obj/structure/chair/bench/church{
+	dir = 1
 	},
-/obj/structure/fluff/railing/wood{
-	dir = 4
-	},
-/turf/open/floor/ruinedwood/darker,
+/obj/structure/carpet/purple,
+/turf/open/floor/church,
 /area/indoors/town/church/chapel)
 "xYm" = (
 /obj/structure/flora/grass/water,
@@ -65127,7 +65492,7 @@ iSH
 tUK
 ugK
 guX
-iIg
+epm
 qlB
 twU
 hRe
@@ -65655,7 +66020,7 @@ oXW
 cQC
 nHX
 aJI
-iIg
+epm
 iDb
 fiy
 hgD
@@ -65787,7 +66152,7 @@ jqM
 cQC
 riQ
 cQC
-iIg
+epm
 uNe
 fiy
 hgD
@@ -77392,13 +77757,13 @@ aJX
 aJX
 hye
 qqq
-fXe
+nvR
 tRZ
 tRZ
 hye
-fXe
+nvR
 hye
-fXe
+nvR
 tRZ
 lsg
 nXl
@@ -77654,7 +78019,7 @@ aJX
 mTr
 mTr
 mTr
-fXe
+aZX
 uCH
 crm
 rfk
@@ -78182,15 +78547,15 @@ aJX
 bFF
 jgF
 qAs
-fXe
+aZX
 cFC
 sgC
 fwS
 tCM
 lfg
-pPv
+caZ
 gon
-gon
+lHo
 lfg
 bNZ
 fNh
@@ -78320,9 +78685,9 @@ fNh
 lUV
 mkQ
 aSR
-ucK
+ezj
 ofs
-ofs
+vLj
 lfg
 vSZ
 lUf
@@ -78454,7 +78819,7 @@ miE
 lfg
 fGx
 vIO
-vIO
+iqg
 koH
 lfg
 aHc
@@ -78576,7 +78941,7 @@ aJX
 aJX
 aJX
 bml
-uay
+rBL
 dTP
 hye
 ugZ
@@ -78707,9 +79072,9 @@ aJX
 aJX
 aJX
 aJX
-fXe
+aZX
 fSE
-cRO
+wUf
 hye
 esE
 fNh
@@ -78718,7 +79083,7 @@ miE
 lfg
 pPv
 gon
-gon
+xYl
 nuu
 lfg
 aHc
@@ -78841,7 +79206,7 @@ aJX
 aJX
 hye
 uft
-jlQ
+xLk
 hye
 wAj
 fNh
@@ -78850,7 +79215,7 @@ jDX
 aSR
 ucK
 ofs
-ofs
+mqr
 vSZ
 lfg
 wAF
@@ -78973,16 +79338,16 @@ aJX
 aJX
 hye
 qun
-jlQ
+qFI
 jlQ
 vrU
 fNh
 koX
 xpU
 lfg
-fGx
+gbZ
 vIO
-vIO
+lis
 lfg
 mxX
 tNW
@@ -79106,7 +79471,7 @@ bkG
 xhb
 oqw
 oqw
-oqw
+xLk
 wAj
 nMc
 fZU
@@ -79120,7 +79485,7 @@ wAj
 wAj
 icd
 wAj
-wAj
+rQQ
 aJX
 aJX
 aJX
@@ -79240,8 +79605,8 @@ dBS
 hye
 mJn
 hye
-hye
-hye
+tNT
+tNT
 hye
 hye
 jOL
@@ -79373,8 +79738,8 @@ hye
 wBg
 anf
 jlQ
-aZX
-dgN
+jlQ
+fEw
 hye
 vhZ
 bGf
@@ -79502,16 +79867,16 @@ bFF
 ezB
 qIC
 hye
-hye
-eQd
+ngy
+cRO
+iFs
 jlQ
-jlQ
-dgN
+uVJ
 hye
 aJe
 fZm
 xcb
-lsL
+jDA
 fXe
 baA
 jgF
@@ -79766,7 +80131,7 @@ aJX
 rdD
 vzH
 hye
-mws
+qku
 jlQ
 jlQ
 cRO
@@ -79898,12 +80263,12 @@ aJX
 fCI
 aDm
 hye
-dgN
-dgN
-dgN
+tKi
+aAj
+wbB
 aAj
 dgN
-jFe
+hye
 aJX
 hye
 myE
@@ -80030,11 +80395,11 @@ aJX
 aJX
 aJX
 hye
+hye
+owQ
 owQ
 owQ
 hye
-hye
-owQ
 hye
 aJX
 rGo
@@ -90599,7 +90964,7 @@ tkI
 aJP
 uWu
 uWu
-fiN
+wrv
 jjs
 jjs
 fNx
@@ -91257,15 +91622,15 @@ qgl
 wrA
 pIt
 vmB
-xYl
+gJn
 dOG
-mWJ
+gJn
 gJn
 gJn
 dOG
 jqf
 vhP
-ath
+vyU
 tXb
 iAo
 oxA
@@ -91387,14 +91752,14 @@ wAj
 nXD
 qgl
 mNi
-afM
-cbQ
+dNy
+eQd
 afM
 afQ
-afM
-cbQ
+bLg
+eQd
 abQ
-dOG
+kUZ
 jqf
 sSW
 wAj
@@ -91515,18 +91880,18 @@ fNx
 fNx
 fNx
 fNx
-mbM
+uqC
 dOG
 qgl
 mNi
-sSW
+hkk
 cbQ
-sSW
+pYN
 jbQ
-sSW
+gTM
 cbQ
 lag
-dOG
+kUZ
 ycg
 utk
 wAj
@@ -91647,13 +92012,13 @@ fNx
 dvc
 dvc
 dvc
-mbM
+uqC
 wrA
 ycg
 eGe
 afX
 eah
-vuv
+dTX
 jbQ
 vuv
 eah
@@ -91790,7 +92155,7 @@ afR
 cKI
 lwk
 afJ
-rQQ
+dOG
 qgl
 ycg
 pIt
@@ -91917,7 +92282,7 @@ qgl
 kBA
 agb
 qtz
-hAH
+aTG
 jbQ
 hAH
 qtz
@@ -92043,18 +92408,18 @@ fNx
 dvc
 oqk
 tLs
-mbM
+uqC
 dOG
 qgl
 mNi
-sSW
+hkk
 cbQ
-sSW
+pYN
 jbQ
-sSW
+gTM
 cbQ
 lag
-wrA
+lWR
 ycg
 rPH
 wAj
@@ -92180,13 +92545,13 @@ nXD
 qgl
 mNi
 afU
-cbQ
-afU
+leO
+jFe
 afT
-afU
-cbQ
+tql
+leO
 afL
-wrA
+lWR
 jqf
 sSW
 wAj
@@ -92315,13 +92680,13 @@ xsI
 baN
 bEt
 dOG
-uhp
+fIM
 fIM
 fIM
 wrA
 jqf
 gIb
-ath
+vyU
 fNx
 fNx
 fNx
@@ -92436,12 +92801,12 @@ fNx
 fNx
 fNx
 fNx
-dvc
-dvc
-dvc
+tRZ
 tRZ
 hye
 hye
+hye
+vYQ
 vvX
 hye
 hye
@@ -92568,13 +92933,13 @@ fNx
 fNx
 fNx
 fNx
-dvc
-dvc
-dvc
 hye
+jKQ
+hfV
+hQI
 jUF
 aaJ
-rTR
+aaJ
 eAT
 hye
 awy
@@ -92582,9 +92947,9 @@ sgC
 dPG
 ocy
 wAj
-ath
+drS
 wAj
-ath
+drS
 pIt
 fNx
 fNx
@@ -92700,13 +93065,13 @@ fNx
 fNx
 fNx
 fNx
-dvc
-hye
-hye
-hye
+thv
+lsL
+gHR
+gHR
 rYw
-kxu
-kxu
+jZP
+gHR
 rTR
 hye
 qGF
@@ -92832,17 +93197,17 @@ fNx
 fNx
 fNx
 fNx
-dvc
+mWJ
 dag
 gHR
-sjc
-pYN
-xvZ
-kxu
-mqr
+gHR
+hye
+hye
+vxp
+hye
 hye
 afV
-dPG
+llu
 rsg
 cjs
 nAR
@@ -92964,18 +93329,18 @@ fNx
 fNx
 fNx
 fNx
-dvc
-dag
-uqC
+thv
 ofW
-pYN
-jDA
-jDA
+ofW
+ofW
+hye
+kzb
+sjc
 mJe
 hye
 mUr
 wAj
-pIt
+cBA
 pIt
 wAj
 fNx
@@ -93096,13 +93461,13 @@ fNx
 fNx
 fNx
 fNx
-dvc
-tRZ
-tRZ
 hye
-epm
+xvZ
+meg
+ofW
+hye
 pqh
-rTR
+qNm
 oeu
 tRZ
 ewc
@@ -93228,14 +93593,14 @@ fNx
 fNx
 fNx
 fNx
-dvc
-dvc
-dvc
+tRZ
+fcl
 hye
-dag
+fcl
+tRZ
+siW
 hye
-dag
-hye
+siW
 tRZ
 fNx
 fNx
@@ -104720,12 +105085,12 @@ icE
 isa
 nWR
 aKO
-uVJ
-uVJ
+gHg
+gHg
 jLx
-kea
-kea
-seS
+gHg
+gHg
+sxc
 icE
 meB
 oso
@@ -104991,9 +105356,9 @@ wHd
 frk
 gHg
 tMc
-hfV
-lcu
 oBN
+uhp
+vLc
 nGf
 fNx
 fNx
@@ -105248,7 +105613,7 @@ icE
 kez
 nrS
 jXJ
-lUg
+uhp
 lUg
 kgq
 mit
@@ -105388,7 +105753,7 @@ sxc
 kea
 icE
 uzd
-vLc
+seS
 xSr
 icE
 fNx
@@ -105512,7 +105877,7 @@ acF
 diM
 frk
 qQI
-qQI
+gHg
 qQI
 sxc
 jSf
@@ -105520,7 +105885,7 @@ alc
 qQI
 aJq
 oBN
-oBN
+gHg
 bjh
 nGf
 fNx
@@ -106044,7 +106409,7 @@ icE
 sZe
 htE
 hXK
-iSF
+nGf
 dmi
 bKt
 qRw
@@ -106165,7 +106530,7 @@ fNx
 fNx
 fNx
 fNx
-fNx
+dvc
 dvc
 dvc
 icE
@@ -106297,7 +106662,7 @@ fNx
 fNx
 fNx
 fNx
-fNx
+dvc
 dvc
 dvc
 rlC
@@ -106429,9 +106794,9 @@ fNx
 fNx
 fNx
 fNx
-fNx
-fNx
-fNx
+dvc
+dvc
+dvc
 icE
 wSu
 htE
