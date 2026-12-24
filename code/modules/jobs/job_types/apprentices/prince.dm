@@ -113,10 +113,6 @@
 		TRAIT_MEDIUMARMOR
 	)
 
-
-
-
-
 /datum/outfit/heir/daring
 	name = "Prideful Heir (Prince)"
 	pants = /obj/item/clothing/pants/tights
@@ -259,7 +255,7 @@
 		devotion.grant_to(spawned)
 
 /datum/outfit/heir/forgotten
-	name = "Forgotten child (Prince)"
+	name = "Forgotten Child (Prince)"
 	pants = /obj/item/clothing/pants/tights
 	shirt = /obj/item/clothing/armor/gambeson/arming
 	armor = /obj/item/clothing/armor/brigandine/light/garrison
@@ -300,3 +296,82 @@
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/heir/forgotten/sword)
 		if("Shortbow + Shortsword")
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/heir/forgotten/bow)
+
+/datum/attribute_holder/sheet/job/heir/recluse
+	raw_attribute_list = list(
+		STAT_PERCEPTION = 1,
+		STAT_STRENGTH = -1,
+		STAT_INTELLIGENCE = 2,
+		STAT_CONSTITUTION = -1,
+
+		/datum/attribute/skill/magic/arcane = 20,
+		/datum/attribute/skill/combat/knives = 10,
+		/datum/attribute/skill/misc/reading = 30,
+		/datum/attribute/skill/craft/cooking = 10,
+		/datum/attribute/skill/misc/sewing = 10,
+		/datum/attribute/skill/labor/mathematics = 30
+	)
+
+/datum/job/advclass/heir/recluse
+	title = "Reticent Wallflower"
+	tutorial = "The One Envy's power in your blood is mostly dormant, and you count yourself among your other Unawakened siblings. Rather than languish in court as a gossip or sully yourself on the battlefield, you found your solace in books and tomes. Years with your nose buried in books has led to a middling grasp on the arcane arts, though likely to the detriment of your manners and social skills."
+	outfit = /datum/outfit/heir/recluse
+	category_tags = list(CTAG_HEIR)
+	attribute_sheet = /datum/attribute_holder/sheet/job/heir/recluse
+
+	book_type = /obj/item/recipe_book/arcyne
+
+	form_points = 4
+	technique_points = 4
+
+	traits = list(
+		TRAIT_VIRGIN,
+	)
+
+/datum/job/advclass/heir/recluse/on_roundstart(mob/living/spawned, client/player_client)
+	. = ..()
+	var/static/list/selectable_books = list(
+		"Blazing Tome (Fire)" = /obj/item/spellbook/apprentice/starter/fire,
+		"Frostbound Tome (Ice)" = /obj/item/spellbook/apprentice/starter/ice,
+		"Storm-Charged Tome (Lightning)" = /obj/item/spellbook/apprentice/starter/lightning,
+		"Stoneveined Tome (Earth)" = /obj/item/spellbook/apprentice/starter/earth,
+		"Thrice-Warded Tome (Arcane)" = /obj/item/spellbook/apprentice/starter/arcane,
+		"Decay-Touched Tome (Entropy)" = /obj/item/spellbook/apprentice/starter/death,
+		"Verdant Tome (Life)" = /obj/item/spellbook/apprentice/starter/life,
+		"Windswept Tome (Air)" = /obj/item/spellbook/apprentice/starter/air,
+		"Tidebound Tome (Water)" = /obj/item/spellbook/apprentice/starter/water,
+	)
+
+	grant_selected_spellbooks(spawned, selectable_books, 2)
+
+/datum/job/advclass/heir/recluse/after_spawn(mob/living/carbon/human/spawned, client/player_client)
+	. = ..()
+	var/holder = spawned.patron?.devotion_holder
+	if(holder)
+		var/datum/devotion/devotion = new holder()
+		devotion.make_shirleigh_weak()
+		devotion.grant_to(spawned)
+
+/datum/outfit/heir/recluse
+	name = "Reticent Wallflower (Prince)"
+	belt = /obj/item/storage/belt/leather
+	beltl = /obj/item/storage/keyring/heir
+	beltr = /obj/item/storage/belt/pouch/coins/rich
+
+	backpack_contents = list(
+		/obj/item/servant_bell/lord = 1,
+	)
+
+/datum/outfit/heir/recluse/pre_equip(mob/living/carbon/human/equipped_human, visuals_only)
+	. = ..()
+	if(equipped_human.gender == MALE)
+		pants = /obj/item/clothing/pants/tights
+		shirt = /obj/item/clothing/shirt/dress/royal/prince
+		belt = /obj/item/storage/belt/leather
+		shoes = /obj/item/clothing/shoes/nobleboot
+	else
+		belt = /obj/item/storage/belt/leather/cloth/lady
+		head = /obj/item/clothing/head/hennin
+		shirt = /obj/item/clothing/shirt/dress/royal/princess
+		shoes = /obj/item/clothing/shoes/shortboots
+		pants = /obj/item/clothing/pants/tights/colored/random

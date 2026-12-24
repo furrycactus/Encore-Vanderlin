@@ -3,41 +3,10 @@ GLOBAL_LIST_EMPTY(lord_titles)
 
 /datum/attribute_holder/sheet/job/lord
 	raw_attribute_list = list(
-		STAT_STRENGTH = 1,
-		STAT_INTELLIGENCE = 3,
-		STAT_ENDURANCE = 3,
-		STAT_SPEED = 1,
-		STAT_PERCEPTION = 2,
 		STAT_FORTUNE = 5,
-		/datum/attribute/skill/combat/polearms = 20,
-		/datum/attribute/skill/combat/axesmaces = 20,
-		/datum/attribute/skill/combat/crossbows = 30,
 		/datum/attribute/skill/combat/wrestling = 30,
 		/datum/attribute/skill/combat/unarmed = 10,
 		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-		/datum/attribute/skill/misc/swimming = 10,
-		/datum/attribute/skill/misc/climbing = 10,
-		/datum/attribute/skill/misc/athletics = 30,
-		/datum/attribute/skill/misc/reading = 40,
-		/datum/attribute/skill/misc/riding = 30,
-		/datum/attribute/skill/labor/mathematics = 30
-	)
-
-/datum/attribute_holder/sheet/job/lord/old
-	raw_attribute_list = list(
-		STAT_STRENGTH = 1,
-		STAT_INTELLIGENCE = 3,
-		STAT_ENDURANCE = 3,
-		STAT_SPEED = 1,
-		STAT_PERCEPTION = 2,
-		STAT_FORTUNE = 5,
-		/datum/attribute/skill/combat/polearms = 20,
-		/datum/attribute/skill/combat/axesmaces = 20,
-		/datum/attribute/skill/combat/crossbows = 30,
-		/datum/attribute/skill/combat/wrestling = 30,
-		/datum/attribute/skill/combat/unarmed = 10,
-		/datum/attribute/skill/combat/swords = 50,
 		/datum/attribute/skill/combat/knives = 30,
 		/datum/attribute/skill/misc/swimming = 10,
 		/datum/attribute/skill/misc/climbing = 10,
@@ -99,8 +68,6 @@ GLOBAL_LIST_EMPTY(lord_titles)
 		TRAIT_NOBLE_POWER,
 		TRAIT_NOBLE_LOCAL,
 		TRAIT_NOSEGRAB,
-		TRAIT_HEAVYARMOR,
-		TRAIT_MEDIUMARMOR,
 	)
 
 	voicepack_m = /datum/voicepack/male/evil
@@ -238,3 +205,40 @@ GLOBAL_LIST_EMPTY(lord_titles)
 	if(SSmapping.config?.monarch_title_f)
 		honorary_f = "Former [SSmapping.config.monarch_title_f]"
 
+/datum/attribute_holder/sheet/job/lord/daring
+	raw_attribute_list = list(
+		STAT_STRENGTH = 3,
+		STAT_INTELLIGENCE = 1,
+		STAT_ENDURANCE = 3,
+		STAT_SPEED = 1,
+		STAT_PERCEPTION = 2,
+	)
+
+/datum/job/advclass/lord/daring
+	title = "Prideful Regent"
+	tutorial = "You're a somebody, someone important. You were always able to harness the powers of the One Envy well, and have some semblance of control over a sword, at least."
+	outfit = /datum/outfit/heir/daring
+	category_tags = list(CTAG_HEIR)
+
+	attribute_sheet = /datum/attribute_holder/sheet/job/heir/daring
+
+	traits = list(
+		TRAIT_MEDIUMARMOR,
+		TRAIT_HEAVYARMOR,
+	)
+
+/datum/outfit/heir/daring
+	name = "Prideful Heir (Prince)"
+	pants = /obj/item/clothing/pants/tights
+	shirt = /obj/item/clothing/shirt/undershirt/colored/guard
+	armor = /obj/item/clothing/armor/chainmail
+	shoes = /obj/item/clothing/shoes/nobleboot
+	belt = /obj/item/storage/belt/leather
+	beltl = /obj/item/weapon/sword
+	beltr = /obj/item/storage/keyring/heir
+	neck = /obj/item/storage/belt/pouch/coins/rich
+	backr = /obj/item/storage/backpack/satchel
+
+	backpack_contents = list(
+		/obj/item/servant_bell/lord = 1,
+	)
